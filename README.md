@@ -1,2 +1,2 @@
-# laboratorio_git
+# laboratorio_git.
 Laboratorios 
